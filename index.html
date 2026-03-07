@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IBX Trader | Premium Trading Platform</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="assets/js/tailwind-config.js"></script>
+    <!-- Tailwind custom CSS -->
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .glass {
+                @apply bg-dark-800/60 backdrop-blur-md border border-white/5;
+            }
+            .text-gradient {
+                @apply bg-clip-text text-transparent bg-gradient-to-r from-brand-500 to-cyan-400;
+            }
+        }
+    </style>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;800;900&display=swap" rel="stylesheet">
+    <!-- AOS for animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body class="bg-gray-900 text-white font-sans antialiased selection:bg-brand-500 selection:text-white">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass transition-all duration-300 border-b border-white/5" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center gap-2 cursor-pointer" onclick="window.location.href='index.html'">
+                    <div class="w-10 h-10 rounded-lg bg-gradient-to-tr from-brand-600 to-brand-400 flex items-center justify-center font-heading font-bold text-xl shadow-[0_0_15px_rgba(34,197,94,0.5)] text-dark-900">
+                        IBX
+                    </div>
+                    <span class="font-heading font-bold text-2xl tracking-tight">TRADER</span>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="index.html" class="text-brand-400 font-medium transition-colors">Home</a>
+                    <a href="about.html" class="text-gray-300 hover:text-white transition-colors">About</a>
+                    <a href="services.html" class="text-gray-300 hover:text-white transition-colors">Services</a>
+                    <a href="contact.html" class="text-gray-300 hover:text-white transition-colors">Contact</a>
+                    <a href="#join" class="bg-brand-500 hover:bg-brand-400 text-dark-900 px-6 py-2.5 rounded-full font-semibold transition-all transform hover:scale-105 shadow-[0_0_20px_rgba(34,197,94,0.3)]">Join Now</a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-gray-300 hover:text-white focus:outline-none p-2 rounded-lg bg-white/5">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden glass border-t border-white/5 absolute w-full pb-4 px-4 bg-dark-900/95">
+            <a href="index.html" class="block py-4 text-brand-400 font-medium border-b border-white/5 text-center">Home</a>
+            <a href="about.html" class="block py-4 text-gray-300 hover:text-white border-b border-white/5 text-center">About</a>
+            <a href="services.html" class="block py-4 text-gray-300 hover:text-white border-b border-white/5 text-center">Services</a>
+            <a href="contact.html" class="block py-4 text-gray-300 hover:text-white border-b border-white/5 text-center">Contact</a>
+            <div class="pt-6 pb-2 px-4">
+                <a href="#join" class="block text-center bg-brand-500 text-dark-900 px-6 py-4 rounded-full font-bold w-full shadow-[0_0_20px_rgba(34,197,94,0.3)]">Join Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden min-h-screen flex flex-col justify-center">
+        <!-- Background Elements -->
+        <div class="absolute inset-0 z-0 select-none pointer-events-none">
+            <img src="assets/images/hero_bg.png" alt="Trading Background" class="w-full h-full object-cover opacity-30 mix-blend-screen mask-image-gradient">
+        </div>
+        <div class="absolute inset-0 bg-gradient-to-b from-dark-900/60 via-dark-900/80 to-dark-900 z-0"></div>
+        <div class="absolute top-1/4 left-1/2 -translate-x-1/2 w-[800px] h-[800px] bg-brand-500/20 rounded-full blur-[120px] -z-10 animate-pulse"></div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center flex-1">
+            <div data-aos="fade-up" data-aos-duration="1000">
+                <span class="inline-flex items-center gap-2 py-1.5 px-4 rounded-full bg-white/5 border border-white/10 text-brand-400 text-sm font-semibold tracking-wider mb-8 shadow-inner backdrop-blur-sm">
+                    <span class="relative flex h-3 w-3">
+                      <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-brand-400 opacity-75"></span>
+                      <span class="relative inline-flex rounded-full h-3 w-3 bg-brand-500"></span>
+                    </span>
+                    LIVE REAL-TIME TRADING
+                </span>
+                <h1 class="text-5xl md:text-7xl lg:text-8xl font-heading font-black tracking-tight mb-8 leading-tight">
+                    Dominate Markets with <br>
+                    <span class="text-gradient">IBX Trader</span>
+                </h1>
+                <p class="mt-6 text-xl text-gray-400 max-w-3xl mx-auto mb-10 font-light leading-relaxed">
+                    Join the elite community of modern traders. We provide ultra-fast analysis, algorithmic signals, and premium mentorship to multiply your portfolio.
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center gap-6">
+                    <a href="#join" class="bg-brand-500 hover:bg-brand-400 text-dark-900 px-8 py-4 rounded-full font-bold text-lg transition-all transform hover:-translate-y-1 hover:shadow-[0_10px_40px_rgba(34,197,94,0.4)] flex items-center justify-center gap-3">
+                        Get Started <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="about.html" class="glass hover:bg-white/10 text-white px-8 py-4 rounded-full font-bold text-lg transition-all flex items-center justify-center gap-3 hover:-translate-y-1">
+                        Learn More <i class="fas fa-play text-brand-400"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Floating Stats Card -->
+            <div class="mt-24 max-w-5xl mx-auto glass rounded-3xl p-8 md:p-12 border border-white/10 shadow-[0_0_50px_rgba(0,0,0,0.5)] relative overflow-hidden" data-aos="fade-up" data-aos-delay="300">
+                <div class="absolute -top-24 -right-24 w-48 h-48 bg-brand-500/20 rounded-full blur-[50px]"></div>
+                <div class="grid grid-cols-2 lg:grid-cols-4 gap-8 md:gap-12 relative z-10">
+                    <div class="text-center group">
+                        <div class="text-4xl md:text-5xl font-heading font-black text-white mb-2 group-hover:text-brand-400 transition-colors"><span class="counter" data-target="5000">0</span>+</div>
+                        <div class="text-gray-400 text-sm font-semibold uppercase tracking-widest">Active Traders</div>
+                    </div>
+                    <div class="text-center group">
+                        <div class="text-4xl md:text-5xl font-heading font-black text-white mb-2 group-hover:text-cyan-400 transition-colors"><span class="counter" data-target="98">0</span>%</div>
+                        <div class="text-gray-400 text-sm font-semibold uppercase tracking-widest">Success Rate</div>
+                    </div>
+                    <div class="text-center group">
+                        <div class="text-4xl md:text-5xl font-heading font-black text-white mb-2 group-hover:text-brand-400 transition-colors">$<span class="counter" data-target="10">0</span>M+</div>
+                        <div class="text-gray-400 text-sm font-semibold uppercase tracking-widest">Trading Volume</div>
+                    </div>
+                    <div class="text-center group">
+                        <div class="text-4xl md:text-5xl font-heading font-black text-white mb-2 group-hover:text-purple-400 transition-colors"><span class="counter" data-target="24">0</span>/7</div>
+                        <div class="text-gray-400 text-sm font-semibold uppercase tracking-widest">Premium Support</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Features Section -->
+    <section class="py-32 bg-dark-900 border-t border-white/5 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-20" data-aos="fade-up">
+                <h2 class="text-4xl md:text-6xl font-heading font-black mb-6">Why Choose <span class="text-gradient">IBX</span>?</h2>
+                <p class="text-gray-400 max-w-2xl mx-auto text-xl font-light">We provide military-grade trading tools and insights to give you an unfair advantage in the markets.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="glass p-10 rounded-3xl hover:-translate-y-3 transition-transform duration-500 group relative overflow-hidden" data-aos="fade-up" data-aos-delay="100">
+                    <div class="absolute inset-0 bg-gradient-to-br from-brand-500/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                    <div class="w-20 h-20 rounded-2xl bg-brand-500/10 flex items-center justify-center mb-8 border border-brand-500/20 group-hover:bg-brand-500/20 transition-all duration-500 group-hover:scale-110">
+                        <i class="fas fa-satellite-dish text-4xl text-brand-400"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 font-heading group-hover:text-brand-400 transition-colors">Real-time Signals</h3>
+                    <p class="text-gray-400 leading-relaxed text-lg">Get highly accurate, algorithmically verified trading signals delivered straight to your devices with zero latency.</p>
+                </div>
+                <!-- Feature 2 -->
+                <div class="glass p-10 rounded-3xl hover:-translate-y-3 transition-transform duration-500 group relative overflow-hidden" data-aos="fade-up" data-aos-delay="200">
+                    <div class="absolute inset-0 bg-gradient-to-br from-cyan-500/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                    <div class="w-20 h-20 rounded-2xl bg-cyan-500/10 flex items-center justify-center mb-8 border border-cyan-500/20 group-hover:bg-cyan-500/20 transition-all duration-500 group-hover:scale-110">
+                        <i class="fas fa-brain text-4xl text-cyan-400"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 font-heading group-hover:text-cyan-400 transition-colors">Expert Mentorship</h3>
+                    <p class="text-gray-400 leading-relaxed text-lg">Learn directly from 7-figure funded traders. We break down the exact strategies used by institutional banks.</p>
+                </div>
+                <!-- Feature 3 -->
+                <div class="glass p-10 rounded-3xl hover:-translate-y-3 transition-transform duration-500 group relative overflow-hidden" data-aos="fade-up" data-aos-delay="300">
+                    <div class="absolute inset-0 bg-gradient-to-br from-purple-500/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                    <div class="w-20 h-20 rounded-2xl bg-purple-500/10 flex items-center justify-center mb-8 border border-purple-500/20 group-hover:bg-purple-500/20 transition-all duration-500 group-hover:scale-110">
+                        <i class="fas fa-shield-halved text-4xl text-purple-400"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 font-heading group-hover:text-purple-400 transition-colors">Risk Management</h3>
+                    <p class="text-gray-400 leading-relaxed text-lg">Master the psychology of trading. Our proprietary risk calculator ensures your capital is protected in every trade.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="py-32 relative overflow-hidden" id="join">
+        <div class="absolute inset-0 bg-brand-600">
+            <div class="absolute inset-0 opacity-20" style="background-image: radial-gradient(#fff 2px, transparent 2px); background-size: 30px 30px;"></div>
+            <div class="absolute inset-0 bg-gradient-to-r from-dark-900/90 to-transparent mix-blend-multiply"></div>
+        </div>
+        
+        <div class="relative max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center" data-aos="zoom-in">
+            <h2 class="text-5xl md:text-7xl font-heading font-black mb-8 text-white drop-shadow-xl text-dark-900">Ready for Financial Freedom?</h2>
+            <p class="text-dark-800 text-2xl font-medium mb-12 max-w-3xl mx-auto opacity-90">Stop blowing accounts. Join thousands of consistently profitable traders in the IBX community today.</p>
+            
+            <form class="max-w-xl mx-auto flex flex-col sm:flex-row gap-4">
+                <input type="email" placeholder="Enter your best email address" class="flex-1 px-8 py-5 rounded-full bg-white/90 border-0 focus:ring-4 focus:ring-dark-900/30 text-dark-900 font-bold text-lg placeholder-gray-500 shadow-xl transition-all">
+                <button type="submit" class="px-10 py-5 rounded-full bg-dark-900 hover:bg-dark-800 text-brand-400 font-black text-lg transition-all shadow-xl hover:-translate-y-1 hover:shadow-2xl uppercase tracking-wider">
+                    Join VIP
+                </button>
+            </form>
+            <p class="text-dark-800/80 mt-6 text-sm font-semibold"><i class="fas fa-lock mr-2"></i>100% Secure. We never spam.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark-800 border-t border-white/5 pt-20 pb-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
+                <!-- Brand col -->
+                <div class="col-span-1 md:col-span-2">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-10 h-10 rounded-lg bg-brand-500 flex items-center justify-center font-heading font-bold text-dark-900 text-xl">IBX</div>
+                        <span class="font-heading font-black text-3xl tracking-tight text-white">TRADER</span>
+                    </div>
+                    <p class="text-gray-400 mb-8 max-w-md text-lg leading-relaxed">Empowering the new generation of retail traders with institutional-grade tools and education.</p>
+                    <div class="flex gap-4">
+                        <a href="#" class="w-12 h-12 rounded-full glass flex items-center justify-center text-white hover:bg-brand-500 hover:text-dark-900 hover:-translate-y-1 transition-all"><i class="fab fa-twitter text-xl"></i></a>
+                        <a href="#" class="w-12 h-12 rounded-full glass flex items-center justify-center text-white hover:bg-brand-500 hover:text-dark-900 hover:-translate-y-1 transition-all"><i class="fab fa-instagram text-xl"></i></a>
+                        <a href="#" class="w-12 h-12 rounded-full glass flex items-center justify-center text-white hover:bg-brand-500 hover:text-dark-900 hover:-translate-y-1 transition-all"><i class="fab fa-telegram text-xl"></i></a>
+                        <a href="#" class="w-12 h-12 rounded-full glass flex items-center justify-center text-white hover:bg-brand-500 hover:text-dark-900 hover:-translate-y-1 transition-all"><i class="fab fa-discord text-xl"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Links -->
+                <div>
+                    <h4 class="text-white font-bold text-lg mb-6 font-heading">Quick Links</h4>
+                    <ul class="space-y-4">
+                        <li><a href="index.html" class="text-gray-400 hover:text-brand-400 transition-colors">Home</a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-brand-400 transition-colors">About Us</a></li>
+                        <li><a href="services.html" class="text-gray-400 hover:text-brand-400 transition-colors">Services</a></li>
+                        <li><a href="contact.html" class="text-gray-400 hover:text-brand-400 transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Legal -->
+                <div>
+                    <h4 class="text-white font-bold text-lg mb-6 font-heading">Legal</h4>
+                    <ul class="space-y-4">
+                        <li><a href="#" class="text-gray-400 hover:text-brand-400 transition-colors">Terms of Service</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-brand-400 transition-colors">Privacy Policy</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-brand-400 transition-colors">Risk Disclosure</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-white/5 pt-8 text-center text-gray-500">
+                <p class="mb-2">&copy; <span id="year"></span> IBX Trader. All rights reserved.</p>
+                <p class="text-sm">High Risk Warning: Trading foreign exchange, cryptocurrency, and other financial instruments on margin carries a high level of risk, and may not be suitable for all investors.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="assets/js/script.js"></script>
+</body>
+</html>

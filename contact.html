@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | IBX Trader</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="assets/js/tailwind-config.js"></script>
+    <!-- Tailwind custom CSS -->
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .glass {
+                @apply bg-dark-800/60 backdrop-blur-md border border-white/5;
+            }
+            .text-gradient {
+                @apply bg-clip-text text-transparent bg-gradient-to-r from-brand-500 to-cyan-400;
+            }
+        }
+    </style>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;800;900&display=swap" rel="stylesheet">
+    <!-- AOS for animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body class="bg-dark-900 text-white font-sans antialiased selection:bg-brand-500 selection:text-white">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass transition-all duration-300 border-b border-white/5" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center gap-2 cursor-pointer" onclick="window.location.href='index.html'">
+                    <div class="w-10 h-10 rounded-lg bg-gradient-to-tr from-brand-600 to-brand-400 flex items-center justify-center font-heading font-bold text-xl shadow-[0_0_15px_rgba(34,197,94,0.5)] text-dark-900">
+                        IBX
+                    </div>
+                    <span class="font-heading font-bold text-2xl tracking-tight">TRADER</span>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="index.html" class="text-gray-300 hover:text-white transition-colors">Home</a>
+                    <a href="about.html" class="text-gray-300 hover:text-white transition-colors">About</a>
+                    <a href="services.html" class="text-gray-300 hover:text-white transition-colors">Services</a>
+                    <a href="contact.html" class="text-brand-400 font-medium transition-colors">Contact</a>
+                    <a href="index.html#join" class="bg-brand-500 hover:bg-brand-400 text-dark-900 px-6 py-2.5 rounded-full font-semibold transition-all transform hover:scale-105 shadow-[0_0_20px_rgba(34,197,94,0.3)]">Join Now</a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-gray-300 hover:text-white focus:outline-none p-2 rounded-lg bg-white/5">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden glass border-t border-white/5 absolute w-full pb-4 px-4 bg-dark-900/95">
+            <a href="index.html" class="block py-4 text-gray-300 hover:text-white border-b border-white/5 text-center">Home</a>
+            <a href="about.html" class="block py-4 text-gray-300 hover:text-white border-b border-white/5 text-center">About</a>
+            <a href="services.html" class="block py-4 text-gray-300 hover:text-white border-b border-white/5 text-center">Services</a>
+            <a href="contact.html" class="block py-4 text-brand-400 font-medium border-b border-white/5 text-center">Contact</a>
+            <div class="pt-6 pb-2 px-4">
+                <a href="index.html#join" class="block text-center bg-brand-500 text-dark-900 px-6 py-4 rounded-full font-bold w-full shadow-[0_0_20px_rgba(34,197,94,0.3)]">Join Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <div class="relative pt-40 pb-20 border-b border-white/5 overflow-hidden">
+        <div class="absolute top-0 right-1/4 w-[400px] h-[400px] bg-brand-500/10 rounded-full blur-[100px] -z-10"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center" data-aos="fade-down">
+            <h1 class="text-5xl md:text-7xl font-heading font-black tracking-tight mb-6">Get in <span class="text-gradient">Touch</span></h1>
+            <p class="text-xl text-gray-400 max-w-3xl mx-auto font-light leading-relaxed">Have questions about our mentorship or signals? Our support team is available 24/7.</p>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <section class="py-24 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+                
+                <!-- Contact Info -->
+                <div data-aos="fade-right">
+                    <h2 class="text-3xl md:text-4xl font-heading font-black mb-8">Reach Out Direct</h2>
+                    <p class="text-gray-400 mb-10 text-lg">Whether you are looking to join VIP, apply for 1-on-1 mentorship, or just want to chat about the markets, we are here for you.</p>
+
+                    <div class="space-y-8">
+                        <div class="flex items-start gap-6">
+                            <div class="w-14 h-14 rounded-2xl glass flex items-center justify-center text-brand-400 shrink-0">
+                                <i class="fas fa-envelope text-2xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-bold mb-1">Email Support</h4>
+                                <p class="text-gray-400 mb-2">Typically replies within 1 hour.</p>
+                                <a href="mailto:support@ibxtrader.com" class="text-white hover:text-brand-400 font-medium transition-colors">support@ibxtrader.com</a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-6">
+                            <div class="w-14 h-14 rounded-2xl glass flex items-center justify-center text-blue-400 shrink-0">
+                                <i class="fab fa-telegram text-2xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-bold mb-1">Telegram Support</h4>
+                                <p class="text-gray-400 mb-2">Fastest way to get help regarding signals.</p>
+                                <a href="#" class="text-white hover:text-blue-400 font-medium transition-colors">@IBXSupport</a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-6">
+                            <div class="w-14 h-14 rounded-2xl glass flex items-center justify-center text-purple-400 shrink-0">
+                                <i class="fas fa-map-marker-alt text-2xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-bold mb-1">Headquarters</h4>
+                                <p class="text-gray-400 mb-2">Dubai Financial District</p>
+                                <span class="text-white font-medium">Dubai, UAE</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-12 pt-12 border-t border-white/5">
+                        <h4 class="text-xl font-bold mb-6">Follow Us</h4>
+                        <div class="flex gap-4">
+                            <a href="#" class="w-12 h-12 rounded-full glass hover:bg-brand-500 hover:text-dark-900 flex items-center justify-center transition-all text-xl"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="w-12 h-12 rounded-full glass hover:bg-brand-500 hover:text-dark-900 flex items-center justify-center transition-all text-xl"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="w-12 h-12 rounded-full glass hover:bg-brand-500 hover:text-dark-900 flex items-center justify-center transition-all text-xl"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div data-aos="fade-left">
+                    <div class="glass p-8 md:p-10 rounded-3xl border border-white/10 shadow-2xl relative overflow-hidden">
+                        <div class="absolute top-0 right-0 w-32 h-32 bg-brand-500/10 rounded-full blur-[50px]"></div>
+                        <h3 class="text-2xl font-heading font-black mb-8 relative z-10">Send a Message</h3>
+                        
+                        <form class="relative z-10 space-y-6">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                                <div class="space-y-2">
+                                    <label class="text-sm font-semibold text-gray-300">First Name</label>
+                                    <input type="text" class="w-full bg-dark-900/50 border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-brand-500 focus:ring-1 focus:ring-brand-500 transition-colors" placeholder="John">
+                                </div>
+                                <div class="space-y-2">
+                                    <label class="text-sm font-semibold text-gray-300">Last Name</label>
+                                    <input type="text" class="w-full bg-dark-900/50 border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-brand-500 focus:ring-1 focus:ring-brand-500 transition-colors" placeholder="Doe">
+                                </div>
+                            </div>
+                            
+                            <div class="space-y-2">
+                                <label class="text-sm font-semibold text-gray-300">Email Address</label>
+                                <input type="email" class="w-full bg-dark-900/50 border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-brand-500 focus:ring-1 focus:ring-brand-500 transition-colors" placeholder="john@example.com">
+                            </div>
+
+                            <div class="space-y-2">
+                                <label class="text-sm font-semibold text-gray-300">Inquiry Type</label>
+                                <select class="w-full bg-dark-900/50 border border-white/10 rounded-xl px-4 py-3 text-gray-300 focus:outline-none focus:border-brand-500 focus:ring-1 focus:ring-brand-500 transition-colors appearance-none">
+                                    <option>General Support</option>
+                                    <option>VIP Membership</option>
+                                    <option>1-on-1 Mentorship Mentorship Application</option>
+                                    <option>Technical Issue</option>
+                                </select>
+                            </div>
+
+                            <div class="space-y-2">
+                                <label class="text-sm font-semibold text-gray-300">Message</label>
+                                <textarea rows="4" class="w-full bg-dark-900/50 border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-brand-500 focus:ring-1 focus:ring-brand-500 transition-colors resize-none" placeholder="How can we help you?"></textarea>
+                            </div>
+
+                            <button type="submit" class="w-full bg-brand-500 hover:bg-brand-400 text-dark-900 font-bold py-4 rounded-xl transition-all shadow-lg hover:shadow-brand-500/25 transform hover:-translate-y-1">
+                                Send Message <i class="fas fa-paper-plane ml-2"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark-900 pt-10 pb-10 border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-gray-500 text-sm">
+            <p>&copy; <span id="year"></span> IBX Trader. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="assets/js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+/* Custom CSS for IBX Trader */
+/* The layout primarily uses Tailwind CSS utility classes and config. */
+
+html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+/* Custom fade effects overlay */
+.mask-image-gradient {
+    mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 0%, rgba(0,0,0,0) 100%);
+    -webkit-mask-image: -webkit-linear-gradient(top, rgba(0,0,0,1) 0%, rgba(0,0,0,0) 100%);
+}
+
+.mask-image-top {
+    mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 50%, rgba(0,0,0,0) 100%);
+    -webkit-mask-image: -webkit-linear-gradient(top, rgba(0,0,0,1) 50%, rgba(0,0,0,0) 100%);
+}
+
+/* Glowing text selection */
+::selection {
+    background: #22c55e;
+    color: #fff;
+}
